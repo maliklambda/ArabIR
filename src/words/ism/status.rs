@@ -1,5 +1,5 @@
 /// All info related to the status of an Ism.
-#[derive(Debug, Clone, Copy, PartialEq)]
+#[derive(Debug, Clone, Copy, PartialEq, Default)]
 pub struct StatusInfo {
     pub status: Status,
     pub weight: Weight,
@@ -7,10 +7,11 @@ pub struct StatusInfo {
 }
 
 /// The status of an Ism.
-#[derive(Debug, Clone, Copy, PartialEq)]
+#[derive(Debug, Clone, Copy, PartialEq, Default)]
 pub enum Status {
     /// The doer/acteur.
     /// Also serves as the default status.
+    #[default]
     Raf,
 
     /// A detail of some kind.
@@ -21,9 +22,10 @@ pub enum Status {
 }
 
 /// The weight of an Ism.
-#[derive(Debug, Clone, Copy, PartialEq)]
+#[derive(Debug, Clone, Copy, PartialEq, Default)]
 pub enum Weight {
     /// Default
+    #[default]
     Heavy,
 
     /// Remove the "n" sound at the end (e.g. remove tanwiin)
@@ -35,8 +37,9 @@ pub enum Weight {
 }
 
 /// Flexibility of an Ism
-#[derive(Debug, Clone, Copy, PartialEq)]
+#[derive(Debug, Clone, Copy, PartialEq, Default)]
 pub enum Flexibility {
+    #[default]
     FullyFlexible,
     PartlyFlexible,
     NonFlexible,

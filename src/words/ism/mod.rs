@@ -1,8 +1,8 @@
 #![allow(dead_code)]
-mod gender;
-mod number;
-mod status;
-mod typ;
+pub mod gender;
+pub mod number;
+pub mod status;
+pub mod typ;
 
 /// Most fundamental kind of word in Arabic.
 ///

@@ -3,15 +3,15 @@ use crate::words::{fil::Fil, ism::Ism};
 #[derive(Debug, Clone, PartialEq)]
 pub struct JumlahFiliyah {
     /// The verb/act of the sentence
-    fil: Fil,
+    pub fil: Fil,
 
     /// The doer of the action.
     /// May be external or internal (implied by fi'l).
-    faail: Faail,
+    pub faail: Faail,
 
     /// Information about the act (where, what, when, why, how)
     /// Each Maf'uul carries one info.
-    mafuuls: Vec<Mafuul>,
+    pub mafuuls: Vec<Mafuul>,
 }
 
 /// The doer of a fi'l.

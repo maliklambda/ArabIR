@@ -1,7 +1,8 @@
 /// Gender of an Ism.
-#[derive(Debug, Clone, Copy, PartialEq)]
+#[derive(Debug, Clone, Copy, PartialEq, Default)]
 pub enum Gender {
     /// Default gender
+    #[default]
     Masculine,
 
     /// Something that is feminine by nature.

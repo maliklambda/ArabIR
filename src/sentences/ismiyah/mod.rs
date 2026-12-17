@@ -7,8 +7,9 @@ pub struct JumlahIsmiyah {
     pub mubtada: Ism,
 
     /// The main info about the subject.
+    /// Must also be in Raf' status.
     pub khabar: Ism,
 
     /// Additional info about the subject.
-    pub mutalliq_bil_khabar: Vec<()>,
+    pub mutaalliqs_bil_khabar: Vec<()>,
 }

@@ -1,5 +1,5 @@
-mod filiyah;
-mod ismiyah;
+pub mod filiyah;
+pub mod ismiyah;
 
 ///
 #[derive(Debug, Clone, PartialEq)]

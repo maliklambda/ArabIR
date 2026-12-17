@@ -1,8 +1,5 @@
-
-
-
-
 /// All info related to the status of an Ism.
+#[derive(Debug, Clone, Copy, PartialEq)]
 pub struct StatusInfo {
     pub status: Status,
     pub weight: Weight,
@@ -20,10 +17,8 @@ pub enum Status {
     Nasb,
 
     /// Something that is posessed or ism that comes after certain prepositions.
-    Jarr
+    Jarr,
 }
-
-
 
 /// The weight of an Ism.
 #[derive(Debug, Clone, Copy, PartialEq)]
@@ -38,7 +33,6 @@ pub enum Weight {
     /// Assert: Ism.starts_with("AL")
     NonApplicable,
 }
-
 
 /// Flexibility of an Ism
 #[derive(Debug, Clone, Copy, PartialEq)]

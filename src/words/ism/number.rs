@@ -1,18 +1,15 @@
-
-
 /// Denote the number of an Ism.
 #[derive(Debug, Clone, Copy, PartialEq)]
 pub enum Number {
     /// One
     Singular,
 
-    /// Two 
+    /// Two
     Dual,
 
     /// Three or more
-    Plural (PluralKind),
+    Plural(PluralKind),
 }
-
 
 /// Kinds of plurals that an ism in plural may posess.
 #[derive(Debug, Clone, Copy, PartialEq)]
@@ -31,6 +28,6 @@ pub enum PluralKind {
     /// Treated as singular + feminine or what is really is (i.e. masculine/feminine + plural)
     HumanBrokenPl,
 
-    /// Always treated as singular + feminine 
+    /// Always treated as singular + feminine
     NonHumanBrokenPl,
 }

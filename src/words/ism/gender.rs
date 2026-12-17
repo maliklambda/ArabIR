@@ -1,6 +1,3 @@
-
-
-
 /// Gender of an Ism.
 #[derive(Debug, Clone, Copy, PartialEq)]
 pub enum Gender {
@@ -12,10 +9,9 @@ pub enum Gender {
     RealFeminine,
 
     /// Something that is not naturally feminine, but
-    /// is viewed as gramatically feminine 
+    /// is viewed as gramatically feminine
     FakeFeminine(FakeFeminineKind),
 }
-
 
 /// Isms that are unnaturally feminine and the reason for it.
 #[derive(Debug, Clone, Copy, PartialEq)]

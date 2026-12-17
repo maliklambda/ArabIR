@@ -2,7 +2,7 @@
 This project attempts to build a model of the Arabic language as an intermediate representation.
 
 ## The Goal
-Provide an IR that describes the grammer of Arabic in a clear and correct way.
+Provide an IR that describes the grammar of Arabic in a clear and correct way.
 A parser of arabic text and a subsequent translator to other languages is possible.
 
 ## Disclaimer

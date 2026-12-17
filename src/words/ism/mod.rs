@@ -10,11 +10,9 @@ mod typ;
 /// Describes a person, place, thing, idea, concept, adjective, adverb and more.
 #[derive(Debug, Clone, Copy, PartialEq)]
 pub struct Ism {
-    status: status::Status,
-    number: number::Number,
-    gender: gender::Gender,
-    typ: typ::Typ,
-    // TODO: Light vs. Heavy vs. Non-Applicable
-    // TODO: Fully flexible vs. partly flexible vs. non-flexible
+    pub status: status::Status,
+    pub number: number::Number,
+    pub gender: gender::Gender,
+    pub typ: typ::Typ,
 }
 
